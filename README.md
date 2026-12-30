@@ -1,5 +1,5 @@
 # Offsets
-### This repo is to work in unison with the Clarity project (not uploaded just yet)
+### This repo is to work in unison with the Clarity project
 
 meta.json will be updated with newest vexor version for windows once it can be.
 
